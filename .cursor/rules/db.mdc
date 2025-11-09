@@ -1,0 +1,8 @@
+---
+description: 
+globs: *.sql
+alwaysApply: false
+---
+- Use Supabase
+- Sync DB schemas + types
+- Validate inputs using Zod

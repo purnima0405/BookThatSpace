@@ -1,0 +1,7 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+Always use bun for commands.
+Assume that dev server is always running. Don't generate commands like npm run dev. Just ask me to check something if needed.
